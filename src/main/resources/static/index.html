@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportApp - Login</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h1>SportApp 🏋️‍♂️</h1>
+    <p>Your personal gym exercise companion.</p>
+
+    <form action="/login" method="POST">
+        <div class="input-group">
+            <label for="username">Email or Username</label>
+            <input type="text" id="username" name="username" placeholder="athlete@example.com" required>
+        </div>
+
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="button" class="login-btn">Log In & Train</button>
+    </form>
+
+    <div class="footer-text">
+        Ready to get started? <a href="#">Create an account</a>
+    </div>
+</div>
+
+</body>
+</html>
