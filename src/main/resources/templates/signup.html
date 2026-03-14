@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SportApp - Sign Up</title>
+  <title>FitTrack - Sign Up</title>
 
-  <link rel="stylesheet" href="signup.css">
+  <link rel="stylesheet" href="../static/signup.css">
 </head>
 <body>
 
 <div class="login-container">
-  <h1>Join SportApp Now️</h1>
+  <h1>Join FitTrack 🏋️‍♂️</h1>
   <p>Start tracking your workouts today.</p>
 
   <form action="/signup" method="POST">
@@ -29,7 +29,12 @@
       <input type="password" id="password" name="password" placeholder="••••••••" required>
     </div>
 
-    <button type="button" class="login-btn">Create Account</button>
+    <div class="input-group">
+      <label for="confirmPassword">Repeat Password</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••" required>
+    </div>
+
+    <button type="submit" class="login-btn">Create Account</button>
   </form>
 
   <div class="footer-text">
